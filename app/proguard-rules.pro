@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.businessmitra.app.model.** { *; }
+-dontwarn org.json.**

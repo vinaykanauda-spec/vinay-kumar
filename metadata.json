@@ -1,0 +1,6 @@
+{
+  "name": "Business Mitra",
+  "description": "आपका कारोबार, आपका डिजिटल साथी। Your Business, Your Digital Partner — complete bilingual business management, POS billing, digital khata, inventory, voice payment alerts, and financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
